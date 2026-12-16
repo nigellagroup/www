@@ -1,0 +1,95 @@
+#+title: Sobre | Nigella Group
+#+options: toc:nil
+#+language: br
+
+* Sobre o Nigella Group
+:properties:
+:custom_id: about_nigella_group
+:end:
+
+#+include: "../rotating_logo.org"
+
+** Quem somos
+:properties:
+:custom_id: who_we_are
+:end:
+
+O Nigella Group é uma agência de inteligência, com ramificações em cibersegurança e educação, impulsionada por @@html:<abbr title="Táticas, Técnicas e Procedimentos">TTPs</abbr>@@ tradicionais e de próxima geração e focada em capacitar governos, empresas e indivíduos, colocando-os à frente de ameaças. Com sede no Brasil, somos uma das poucas empresas de inteligência existentes neste país, ao mesmo tempo que fornecemos soluções /premium/, padrão do setor e de ponta que levam os resultados para o próximo nível.
+
+O nascimento do Nigella Group foi causado pela constante evolução de interferências estrangeiras e domésticas contra a vida de pessoas normais (principalmente de direita e cristãs), seus trabalhos e uma ordem social mínima. Nossas soluções visam a mitigação, em micro e macro escala, dos danos causados ​​por esse cenário caótico e disruptivo. Dessa forma, trabalharemos para nos tornarmos um símbolo reconhecido de tais esforços.
+
+As mentes por trás do Nigella Group são:
+
+- [[https://sidneypepo.com][Sidney P. J. S. Pinto | Fundador]]: com uma sólida experiência de 10 anos em SecOps, ele é o operador de inteligência por trás de nossas soluções. Capacidade comprovada para mitigar ameaças, melhorar a resiliência de infraestruturas e investigar medidas de segurança pouco conhecidas até nível de /chipset/. Eleva a /baseline/ de qualidade dos resultados de tudo em que trabalha.
+
+- [[https://www.youtube.com/@ellenmanga][Ellen M. J. S. Pinto | Cofundadora]]: da criatividade ao violão, ela é a artista que molda nossa experiência de produtos e de usuário. Liderança e gestão de pessoas também estão incluídas. Proativamente construindo o futuro desta empresa. Quem batizou o Nigella Group baseando-se na flor /Nigella damascena/, inspirada pelo Lótus Branco, de Avatar.
+
+** Como aceitamos pagamentos
+:properties:
+:custom_id: how_we_accept_payments
+:end:
+
+#+begin_quote
+Nota: se você estiver procurando por nossas políticas de reembolso, consulte nossa [[#legal_compliance][conformidade legal]].
+#+end_quote
+
+Nosso objetivo é suportar o máximo de moedas possível, mas atualmente aceitamos:
+
+- Fiduciário
+
+  + BRL
+
+- Crypto
+
+  + BTC
+
+  + XMR
+
+Para moedas fiduciárias, os métodos de pagamento disponíveis são:
+
+- Pix (somente Brasil)
+
+#+begin_quote
+Nota: *pessoas físicas* que optarem por pagar com crypto ganham 20% de desconto em *todas* as soluções disponíveis! Para casos distintos deste, descontos poderão ser discutidos durante negociações.
+#+end_quote
+
+** Open Source
+:properties:
+:custom_id: open_source
+:end:
+
+Quase todos os softwares dos quais o Nigella Group depende são de código aberto (a maioria deles são livres, na verdade). Dessa forma, acreditamos que devemos contribuir de volta para a comunidade.
+
+Apesar de algumas exceções (descritas na nota abaixo), todas as nossas soluções de software estão disponíveis através de repositórios Git espelhados. Seus licenciamentos também priorizam licenças FOSS (p. ex.: GPL, AGPL, etc.). Aqui está a lista completa de espelhos:
+
+- [[https://codeberg.org/nigellagroup][Codeberg]]
+
+- [[https://github.com/nigellagroup][GitHub]]
+
+- [[https://gitlab.com/nigellagroup][GitLab]]
+
+#+begin_quote
+Nota: os softwares que estão isentos de serem de código aberto são aqueles cuja abertura de seu código irá desativá-los como solução ou até mesmo anular todo o seu propósito.
+
+Um bom exemplo dessa exceção é /malware/: se desenvolvermos qualquer espécime real e o publicarmos como código aberto, mais cedo ou mais tarde ele perderá seus efeitos. A razão para isso é bastante óbvia: ele será rapidamente pego pelas listas de detecção, o que significa ser bloqueado. Esse não é um fim desejado para /malware/, certo?
+#+end_quote
+
+** Carreiras
+:properties:
+:custom_id: careers
+:end:
+
+Planejamos evoluir o Nigella Group de várias maneiras, inclusive aumentando nossa equipe. Por enquanto, [[#legal_compliance][devido a várias razões]], isso foi colocado para o futuro (com sorte, em um futuro próximo). Quando começarmos a contratar, esta seção será renomeada como "Quer trabalhar conosco?" e detalhará tudo o que você precisa saber para se juntar a nós.
+
+** Conformidade legal
+:properties:
+:custom_id: legal_compliance
+:end:
+
+Conforme mencionado anteriormente, o Nigella Group está atualmente sediado no Brasil. Isso significa que operamos de acordo com a legislação brasileira.
+
+Em relação aos direitos do consumidor, por exemplo, o que é seguido aqui é o [[https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm][Código de Proteção e Defesa do Consumidor]] brasileiro. Sobre reembolsos, esta lei garante o /Direito de Arrependimento/, o que significa que, para produtos e serviços adquiridos/contratados online, o consumidor tem até 7 dias para solicitar o reembolso. Obviamente, isso só se aplica ao que não foi consumido.
+
+Em relação à formalização, é importante ressaltar que não somos uma empresa formalizada *AINDA*. Essa escolha é indicada pelo SEBRAE, instituição do Brasil que auxilia pequenos e novos negócios em seus primeiros passos. Segundo ele, [[https://www.sebrae-sc.com.br/blog/nanoempreendedor-evoluir-para-formalizacao][pode ser uma boa ideia testar o negócio antes de formalizar]]. Não só: começar informalmente também torna menos frequentes os erros provocados pela burocracia excessiva.
+
+Enquanto não estamos formalizados, sabemos que não poderemos oferecer nossas soluções para /players/ maiores, porém fique ligado, pois estamos trabalhando duro para alcançar isso. Além disso, assim que tivermos a oportunidade de operar fora do Brasil ou mesmo migrar para um país menos sofrido, faremos isso! Nosso "/status/ de formalização" será atualizado à medida que avançarmos.

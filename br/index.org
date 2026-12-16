@@ -1,0 +1,149 @@
+#+title: Início | Nigella Group
+#+options: toc:nil
+#+html_head_extra: <link rel="stylesheet" href="/assets/css/home.css" type="text/css" />
+#+language: br
+
+* Inteligência do futuro. Feita hoje
+:properties:
+:custom_id: tomorrows_intelligence_made_today
+:end:
+
+#+include: "../rotating_logo.org"
+
+Inteligência, Cibersegurança e Educação. @@html:<br>@@ Soluções para governos, empresas e indivíduos.
+
+#+html: <div class="button">
+
+[[file:solutions/index.org][*Conhecer soluções*]]
+
+[[file:contact.org][*Contate-nos*]]
+
+#+html: </div>
+
+** O que entregamos
+:properties:
+:custom_id: what_we_deliver
+:end:
+
+- *Salmos 119:11*
+
+  -----
+
+- *Inteligência Estratégica*
+
+  Proteção de ponta para o que mais importa.
+
+  -----
+
+- *Treinamento Para Todos*
+
+  Educação que coloca indivíduos, de iniciantes até avançados, à frente de ameaças.
+
+  -----
+
+- *Soluções Personalizadas*
+
+  Esforços voltados aos seus ativos, bens e necessidades.
+
+  -----
+
+** Como trabalhamos
+:properties:
+:custom_id: how_we_work
+:end:
+
+#+begin_export html
+<div class="content_container">
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *01* @@html:</span> <br>@@ *Modelagem*
+
+Identifique ameaças e como elas ameaçam.
+
+#+begin_export html
+</div>
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *02* @@html:</span> <br>@@ *Inspeção*
+
+Mapeie superfície de ataque e seus vetores.
+
+#+begin_export html
+</div>
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *03* @@html:</span> <br>@@ *Análise*
+
+Avalie pontos fracos do @@html:<abbr title="Ponto de Vista">PDV</abbr>@@ adversário.
+
+#+begin_export html
+</div>
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *04* @@html:</span> <br>@@ *Mitigação*
+
+Enumerar, reportar e implantar soluções.
+
+#+begin_export html
+</div>
+</div>
+#+end_export
+
+** Nossos eixos
+:properties:
+:custom_id: our_axes
+:end:
+
+#+begin_export html
+<div class="content_container text_centered">
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf04fe;</span> <br>@@ *MISSÃO*
+
+Oferecer /as melhores/ soluções de inteligência.
+
+#+begin_export html
+</div>
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf06d0;</span> <br>@@ *VISÃO*
+
+Se tornar /a principal/ referência na área.
+
+#+begin_export html
+</div>
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf05d1;</span> <br>@@ *VALORES*
+
+Garantir /a melhor/ experiência aos clientes.
+
+#+begin_export html
+</div>
+</div>
+#+end_export
+
+** Contate-nos
+:properties:
+:custom_id: contact_us
+:end:
+
+#+html: <div class="text_centered">
+
+Quer agendar sua avaliação? Solicitar um orçamento? Fazer uma pergunta?
+
+#+html: <div class="button">
+
+[[file:contact.org][*Contactar o Nigella Group*]]
+
+#+begin_export html
+</div>
+</div>
+#+end_export

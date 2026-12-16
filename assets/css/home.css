@@ -1,0 +1,101 @@
+/* #what_we_deliver::before {
+	content: "WHAT_WE_DELIVER";
+}
+
+#how_we_work::before {
+	content: "HOW WE WORK";
+}
+
+#our_axes::before {
+	content: "MISSION, VISION & VALUES";
+} */
+
+/* If changed, don't forget to also change it down below! */
+h1 {
+	padding-top: 1.5em;
+}
+
+.outline-2 {
+	padding-top: calc(1.5em * 3);
+}
+
+#outline-container-tomorrows_intelligence_made_today {
+	background-color: var(--color-bg);
+}
+
+#outline-container-what_we_deliver,
+#outline-container-our_axes {
+	background-color: var(--color-fg);
+}
+
+#outline-container-how_we_work {
+	background-color: var(--color-bg);
+}
+
+#outline-container-contact_us {
+	background-color: var(--color-primary);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+:is(#what_we_deliver,
+	#how_we_work,
+	#our_axes)::before {
+	color: var(--color-primary);
+}
+
+:is(#how_we_work,
+	#contact_us) a,
+#text-tomorrows_intelligence_made_today,
+#text-how_we_work,
+#text-contact_us {
+	color: var(--color-fg);
+}
+
+#text-what_we_deliver li p:nth-child(1),
+#text-what_we_deliver li::marker {
+	font-size: 1.5em;
+}
+
+#text-what_we_deliver li:nth-child(1),
+#text-what_we_deliver li:nth-child(1)::marker {
+	color: var(--color-fg);
+}
+
+#text-what_we_deliver li:nth-child(1):hover {
+	cursor: default;
+}
+
+#text-contact_us {
+	padding-top: 2em;
+}
+
+#text-contact_us .text_centered > p {
+	padding-bottom: 2em;
+}
+
+#text-contact_us p a {
+	color: var(--color-bg);
+}
+
+#text-contact_us .button a {
+	border-color: var(--color-bg);
+	color: var(--color-fg);
+}
+
+#text-contact_us .button a:hover {
+	background-color: var(--color-bg);
+}
+
+@media all and (min-width: 38em) {
+	/* Here is the change point. The multiplied number is h1's text-size */
+	#text-tomorrows_intelligence_made_today {
+		padding: 2em 0 calc(1.5em * 3) 0;
+	}
+
+	#text-contact_us {
+		width: 37em;
+		padding: 2em 0 0 0;
+	}
+}

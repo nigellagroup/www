@@ -1,0 +1,35 @@
+@font-face {
+	font-family: 'Inter';
+	font-display: swap;
+	font-weight: 400;
+	font-stretch: normal;
+	font-style: normal;
+	src: url('Inter-Regular.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Inter';
+	font-display: swap;
+	font-weight: 400;
+	font-stretch: normal;
+	font-style: italic;
+	src: url('Inter-Italic.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Inter';
+	font-display: swap;
+	font-weight: 600;
+	font-stretch: normal;
+	font-style: normal;
+	src: url('Inter-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Inter';
+	font-display: swap;
+	font-weight: 600;
+	font-stretch: normal;
+	font-style: italic;
+	src: url('Inter-SemiBoldItalic.ttf') format('truetype');
+}

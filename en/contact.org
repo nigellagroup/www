@@ -1,0 +1,51 @@
+#+title: Contact | Nigella Group
+#+options: toc:nil
+#+language: en
+
+* Contact us
+:properties:
+:custom_id: contact_us
+:end:
+
+#+include: "../rotating_logo.org"
+
+** How to get in touch
+:properties:
+:custom_id: how_to_get_in_touch
+:end:
+
+The only way to reach us to discuss any formal subject (e.g.: requesting quotes, scheduling assessments, sending proofs of payments, etc.) is through our [[mailto:contact@nigellagroup.com][contact email (contact@nigellagroup.com)]].
+
+As an intelligence agency, we are aware of the many privacy issues in the protocols behind email, so, if your message needs confidentiality, use [[#pgp_key][our PGP key]] to encrypt its contents.
+
+#+begin_quote
+Note: our mail server *is self-hosted*, which means that your emails will be stored in a server ONLY accessible by us. This, although, does NOT mean that no one else can get access to your emails (i.e.: by intercepting them over the network or by getting physical access to our infrastructure), so CONSIDER encrypting them in order to avoid any potential confidentiality violations!
+#+end_quote
+
+After establishing a communication via our email, the contact can be migrated to an instant messaging platform, according to your confidentiality needs.
+
+Non commercial/business contact can also be done via any of our [[#social_media][social media]].
+
+** PGP key
+:properties:
+:custom_id: pgp_key
+:end:
+
+Our PGP key (~0xDCCF81159E92BF1E~) is available through many keyservers (e.g.: [[https://pgp.mit.edu/][MIT]], [[https://keys.openpgp.org/][OpenPGP]] and [[https://keyserver.ubuntu.com/][Ubuntu]]), but you can also [[file:../0xDCCF81159E92BF1E.asc][click here to download it directly]] or copy its content below:
+
+#+include: "../0xDCCF81159E92BF1E.asc" src text
+
+** Social media
+:properties:
+:custom_id: social_media
+:end:
+
+As well as any other 21st century business, Nigella Group is also in social media. All profiles are in the footer of this site. You can also check them from this list:
+
+- [[https://www.instagram.com/nigellagroup][Instagram]]
+
+- [[https://t.me/nigellagroup][Telegram]]
+
+- [[https://www.youtube.com/@nigellagroup][YouTube]]
+
+- [[https://www.linkedin.com/company/nigella-group][LinkedIn]]

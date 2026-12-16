@@ -1,0 +1,95 @@
+#+title: About | Nigella Group
+#+options: toc:nil
+#+language: en
+
+* About Nigella Group
+:properties:
+:custom_id: about_nigella_group
+:end:
+
+#+include: "../rotating_logo.org"
+
+** Who we are
+:properties:
+:custom_id: who_we_are
+:end:
+
+Nigella Group is an intelligence agency, with branches on cybersecurity and education, driven by both old-school and next-generation @@html:<abbr title="Tactics, Techniques and Procedures">TTPs</abbr>@@ and focused in empowering governments, enterprises and individuals, by putting them ahead of threats. As based in Brazil, we are one of the few existing intel companies in this nation, while providing premium, industry-standard and bleeding-edge solutions that takes the results to the next level.
+
+The birth of Nigella Group was caused by the constant evolution of foreign and domestic interference against the lives of normal people (mainly right-wing and Christians), their work and a bare-minimum social order. Our solutions targets the mitigation, in micro and macro scale, of damages caused by this chaotic and disruptive scenario. This way, we'll work to become a recognized symbol of such efforts.
+
+The heads behind Nigella Group are:
+
+- [[https://sidneypepo.com][Sidney P. J. S. Pinto | Founder]]: with a strong 10-year background in SecOps, he's the intel operator behind our solutions. Proven ability to mitigate threats, improve infrastructure resilience and investigate barely known security measures up to chipset-level. Lifts up the quality baseline of results of everything he works on.
+
+- [[https://www.youtube.com/@ellenmanga][Ellen M. J. S. Pinto | Co-founder]]: from creativity to acoustic guitar, she's the artist who shapes our product and user experience. People leadership and management is also bundled. Proactively building the future of this company. Who named Nigella Group based in the /Nigella damascena/ flower, inspired by the White Lotus, from Avatar.
+
+** How we accept payments
+:properties:
+:custom_id: how_we_accept_payments
+:end:
+
+#+begin_quote
+Note: if you're looking for our refund policies, check our [[#legal_compliance][legal compliance]].
+#+end_quote
+
+We aim to support as much currencies as possible, but currently we accept:
+
+- Fiat
+
+  + BRL
+
+- Crypto
+
+  + BTC
+
+  + XMR
+
+For fiat money, available payment methods are:
+
+- Pix (Brazil only)
+
+#+begin_quote
+Note: *individuals* who choose to pay with crypto get 20% discount in *all* available solutions! For cases other than this, discounts can be discussed during negotiations.
+#+end_quote
+
+** Open Source
+:properties:
+:custom_id: open_source
+:end:
+
+Almost all software Nigella Group depends on are open source (most of them are free/libre, indeed). This way, we believe that we should contribute back to the community as well.
+
+Despite a few exceptions (described in the note below), all of our software solutions are available through mirrored Git repositories. Their licensing also prioritizes FOSS licenses (e.g.: GPL, AGPL, etc.). Here is the full list of mirrors:
+
+- [[https://codeberg.org/nigellagroup][Codeberg]]
+
+- [[https://github.com/nigellagroup][GitHub]]
+
+- [[https://gitlab.com/nigellagroup][GitLab]]
+
+#+begin_quote
+Note: the software that are except from being open sourced are those which opening their source will either disable them as a solution or even nullify their whole purpose.
+
+A good example of such exception is malware: if we develop any real world specimen and release it as open source, sooner or later it'll lost its effects. The reason for this is quite obvious: it'll quickly get caught by detection lists, which means getting blocked. That's not a desired end for malware, right?
+#+end_quote
+
+** Careers
+:properties:
+:custom_id: careers
+:end:
+
+We plan to evolve Nigella Group in many ways, including growing our team. For now, [[#legal_compliance][due to various reasons]], this was placed to the future (hopefully, near future). When we start hiring, this section will be renamed as "Wanna work with us?" and it'll detail everything you need to know to join us.
+
+** Legal compliance
+:properties:
+:custom_id: legal_compliance
+:end:
+
+As stated before, Nigella Group is currently based in Brazil. This means we operate according to Brazilian law.
+
+Related to consumer rights, for instance, what takes place here is the Brazilian [[https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm][Law of Protection and Defense of the Consumer]]. About refunds, this law guarantees the /Right to Regret/, which means that, for online acquired/hired products and services, consumers have up to 7 days to request refunding. Obviously, this only applies to what wasn't consumed.
+
+Related to formalization, it's important to note that we are not a formalized business *YET*. Such choice is backed by SEBRAE, a department of Brazil which helps small and new business in their first steps. According to it, [[https://www.sebrae-sc.com.br/blog/nanoempreendedor-evoluir-para-formalizacao][it might be a good idea to probe the business before going formal]]. Not only this: starting informally also makes mistakes led by the massive bureaucracy less common.
+
+While not formalized, we're aware that we'll be unable to offer our solutions to bigger players, but stay tuned, because we're working hard to achieve this. Furthermore, as soon as we get the opportunity to operate out of Brazil or even migrate to a less painful land, we'll do it! Our "formalization status" will be updated as we'll be moving forward.

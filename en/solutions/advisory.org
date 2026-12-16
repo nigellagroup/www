@@ -1,0 +1,153 @@
+#+title: Advisory | Nigella Group
+#+options: toc:nil
+#+language: en
+
+* Advisory
+:properties:
+:custom_id: advisory
+:end:
+
+#+include: "../../rotating_logo.org"
+
+** About this solution
+:properties:
+:custom_id: about_this_solution
+:end:
+
+The advisory (one of our *most requested* solutions) is an intelligence assessment that provides a broad overview and the mitigation of threats and vulnerabilities. It's the best resource for protecting everything that matters!
+
+To do so, first, we conduct an interview to gather information about the assessed subject and its requirements. Then, we extensively model and analyze risks in potential. Finally, we deliver a comprehensive report containing our findings and the respective measures to mitigate them.
+
+Since this solution was built to supply, virtually, all sorts of needs and scenarios, we can *non-exhaustively* list the following topics commonly requested in advisories:
+
+- Adversarial analysis
+
+- Cybersecurity
+
+- Privacy measures
+
+- Anonymity and anonymization
+
+- Operations Security (OpSec)
+
+- Digital detox
+
+- Detection of Psychological Operations (PsyOps)
+
+- Management of intelligence operations
+
+- Incident prevention and response
+
+- Build of secure systems
+
+- Physical security
+
+- References for autodidacts
+
+Also, it's important to discriminate what's NOT (currently) covered in this advisory:
+
+- Compliance for law and standards
+
+- Kinetic/physical self-defense
+
+- Political/geopolitical insights
+
+- Guidance for finances/investments/market
+
+** Available formats
+:properties:
+:custom_id: available_formats
+:end:
+
+As explained, our advisory is available to *any profile* and it's completely made *around customer needs*. Therefore, this solution is provided in 3 formats, each one designed to fit your agenda and availability:
+
+- *Asynchronous*: recommended for autodidacts familiar with learning at their own pace.
+
+  You'll describe your subject, then we'll send the advisory as an audio file and a document containing the technical guidance (if applicable).
+
+- *Synchronous*: recommended for those who prefer an assisted approach.
+
+  We'll schedule a remote meeting with you, then, at the negotiated time and date, we'll conduct the assessment with you live. The conference link will be sent up to one hour in advance.
+
+- *Subscription*: recommended for who need quick assessments and responses.
+
+  You'll receive a direct mean to communicate with us, then we'll be available to give advisories from your updates in real-time. *Flexible* daily support scheduling!
+
+#+begin_quote
+Note: all formats are delivered considering the appropriate measures to make your assessment confidential. Further, all documents and links will be sent through email.
+#+end_quote
+
+** Pricing and refund eligibility
+:properties:
+:custom_id: pricing_and_refund_eligibility
+:end:
+
+#+begin_quote
+Note: see [[file:../about.org::#how_we_accept_payments][how we accept payments]] and choose your preferred method. Also, remember that *individuals* gets 20% off when paying with crypto!
+#+end_quote
+
+- *Asynchronous*
+
+  + *Price*: 20 USD per iteration (i.e.: delivered assessment).
+
+  + *Refund*: eligible at any time up to the delivering.
+
+- *Synchronous*
+
+  + *Price*: 30 USD per hour + 10 USD per each additional 30 minutes.
+
+  + *Refund*: eligible at any time up to the delivering.
+
+- *Subscription*
+
+  + *Price*: 300 USD per month.
+
+  + *Refund*: eligible at any time. If requested after the beginning of activities, only the difference value will be refunded (i.e.: non-worked days).
+
+** Why choose us
+:properties:
+:custom_id: why_choose_us
+:end:
+
+Among so many competitors, our differential lives in our meticulous methodology:
+
+- *Human-only insights*
+
+  Nowadays, most existing solutions relies partial or even entirely on AI. That's not only dangerous because of it's sensitive information leakage, but also because it gives you misinformation that ONLY experts are capable of inferring.
+
+- *No arbitrary endorsement*
+
+  It's usual to find the promotion of products and services thanks to sponsoring. This itself is perfectly fine. The problem comes when who promotes a solution sells it ignoring if it's appropriate for customer's use case, which lead to money loss or even side effects.
+
+- *No vendor lock-in*
+
+  As consumers, we know how problematic vendor lock-in can be. This way, and following the best of consumer rights, we carefully select what's delivered with the capability of replacing by alternatives in mind.
+
+- *Concepts over tools*
+
+  Tools are cheap and are superseded all the time. Concepts don't. Concepts are what makes all the difference!
+
+- *We are up to date*
+
+  For many, staying up to date means following what's disclosed. For us, that's not enough. For us, being up to date means following the *state of the art*. Also, being up to date doesn't mean that the "latest thing" should replace what's battle tested.
+
+- *Scientific validation*
+
+  For what's deterministic, there's no space for guesswork. In other words, if a tactic, technique or procedure can be scientifically validated with a coherent methodology, it should and WILL be.
+
+- *Cost-benefit*
+
+  It's unlikely that you'll find a solution this good for any fraction of our price.
+
+** Interested?
+:properties:
+:custom_id: interested
+:end:
+
+What are you waiting for? *[[file:../contact.org][Contact us]] TODAY*!
+
+#+begin_quote
+Note: [[https://www.gov.br/mdic/pt-br/assuntos/noticias/2023/setembro/portal-nacional-centraliza-emissao-de-nota-fiscal-de-servicos-para-mei][due to a legal requirement for Brazilian businesses]] (i.e.: emitting "tracked" invoices to enterprises and/or governments), this solution is *currently* only offered to individuals. We apologize for such inconvenient.
+
+This note will be updated [[file:../about.org::#legal_compliance][as soon as we formalize]]!
+#+end_quote

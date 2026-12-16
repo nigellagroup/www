@@ -1,0 +1,42 @@
+#+title: Solutions | Nigella Group
+#+options: toc:nil
+#+language: en
+
+* Meet solutions
+:properties:
+:custom_id: meet_solutions
+:end:
+
+#+include: "../../rotating_logo.org"
+
+** Solutions for every need
+:properties:
+:custom_id: solutions_for_every_need
+:end:
+
+#+begin_export html
+<div class="content_container text_centered">
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf199f;</span> <br>@@ *Vertex*
+
+Learning hub
+
+/Coming soon/
+
+#+begin_export html
+</div>
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<img src="/assets/logo/icon.png" height="54px"> <br>@@ *Advisory*
+
+Intelligence assessments
+
+[[file:advisory.org][More info]]
+
+#+begin_export html
+</div>
+</div>
+#+end_export

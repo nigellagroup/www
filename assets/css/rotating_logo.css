@@ -1,0 +1,29 @@
+@keyframes rotating_logo {
+	from {
+		transform: translate(-50%, -50%) rotate(0deg);
+	}
+
+	to {
+		transform: translate(-50%, -50%) rotate(360deg);
+	}
+}
+
+#rotating_logo {
+	width: 150vw;
+	opacity: .4;
+	position: absolute;
+	transform: translate(-50%, -50%);
+	animation: rotating_logo 72s linear 0s infinite;
+}
+
+@media all and (min-width: 38em) {
+	#rotating_logo {
+		width: 100vw;
+	}
+}
+
+@media all and (min-width: 68em) {
+	#rotating_logo {
+		width: 75vw;
+	}
+}

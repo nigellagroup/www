@@ -1,0 +1,149 @@
+#+title: Home | Nigella Group
+#+options: toc:nil
+#+html_head_extra: <link rel="stylesheet" href="/assets/css/home.css" type="text/css" />
+#+language: en
+
+* Tomorrow's intelligence. Made today
+:properties:
+:custom_id: tomorrows_intelligence_made_today
+:end:
+
+#+include: "../rotating_logo.org"
+
+Intelligence, Cybersecurity & Education. @@html:<br>@@ Solutions for governments, enterprises and individuals.
+
+#+html: <div class="button">
+
+[[file:solutions/index.org][*Meet solutions*]]
+
+[[file:contact.org][*Contact us*]]
+
+#+html: </div>
+
+** What we deliver
+:properties:
+:custom_id: what_we_deliver
+:end:
+
+- *Psalm 119:11*
+
+  -----
+
+- *Strategic Intelligence*
+
+  State of the art protection for what matters most.
+
+  -----
+
+- *Training For All*
+
+  Education that puts individuals, from beginners to advanced, ahead of threats.
+
+  -----
+
+- *Customized Solutions*
+
+  Efforts wrapped around your assets, valuables and needs.
+
+  -----
+
+** How we work
+:properties:
+:custom_id: how_we_work
+:end:
+
+#+begin_export html
+<div class="content_container">
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *01* @@html:</span> <br>@@ *Modeling*
+
+Recognize threats and how they threat.
+
+#+begin_export html
+</div>
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *02* @@html:</span> <br>@@ *Inspection*
+
+Map the attack surface and its vectors.
+
+#+begin_export html
+</div>
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *03* @@html:</span> <br>@@ *Analysis*
+
+Assess weaknesses from adversarial @@html:<abbr title="Point of View">POV</abbr>@@.
+
+#+begin_export html
+</div>
+<div class="content_block">
+#+end_export
+
+@@html:<span>@@ *04* @@html:</span> <br>@@ *Mitigation*
+
+Enumerate, report and deploy solutions.
+
+#+begin_export html
+</div>
+</div>
+#+end_export
+
+** Our axes
+:properties:
+:custom_id: our_axes
+:end:
+
+#+begin_export html
+<div class="content_container text_centered">
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf04fe;</span> <br>@@ *MISSION*
+
+Provide /the ultimate/ intelligence solutions.
+
+#+begin_export html
+</div>
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf06d0;</span> <br>@@ *VISION*
+
+Become /the main/ reference in the field.
+
+#+begin_export html
+</div>
+<div class="content_block bigger rounded with_border">
+#+end_export
+
+@@html:<span class="icon">&#xf05d1;</span> <br>@@ *VALUES*
+
+Ensure /the greatest/ experience to our customers.
+
+#+begin_export html
+</div>
+</div>
+#+end_export
+
+** Contact us
+:properties:
+:custom_id: contact_us
+:end:
+
+#+html: <div class="text_centered">
+
+Wanna schedule your assessment? Request a quote? Ask a question?
+
+#+html: <div class="button">
+
+[[file:contact.org][*Contact Nigella Group*]]
+
+#+begin_export html
+</div>
+</div>
+#+end_export

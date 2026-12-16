@@ -1,0 +1,4 @@
+#+html_head_extra: <link rel="stylesheet" href="/assets/css/rotating_logo.css" type="text/css" />
+
+#+attr_html: :id rotating_logo :alt Nigella Group's logo rotating
+[[file:assets/logo/icon.png]]

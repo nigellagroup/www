@@ -1,0 +1,51 @@
+#+title: Contato | Nigella Group
+#+options: toc:nil
+#+language: br
+
+* Contate-nos
+:properties:
+:custom_id: contact_us
+:end:
+
+#+include: "../rotating_logo.org"
+
+** Como entrar em contato
+:properties:
+:custom_id: how_to_get_in_touch
+:end:
+
+A única forma de entrar em contato conosco para tratar de qualquer assunto formal (p. ex.: solicitação de orçamentos, agendamento de avaliações, envio de comprovantes de pagamentos, etc.) é através do nosso [[mailto:contact@nigellagroup.com][email de contato (contact@nigellagroup.com)]].
+
+Como agência de inteligência, estamos cientes dos muitos problemas de privacidade nos protocolos de email, portanto, se sua mensagem precisar de confidencialidade, use [[#pgp_key][nossa chave PGP]] para criptografar seu conteúdo.
+
+#+begin_quote
+Nota: nosso servidor de email *é hospedado por nós*, o que significa que seus emails serão armazenados em um servidor acessível SOMENTE por nós. Isso, contudo, NÃO significa que ninguém mais possa obter acesso aos seus emails (isto é, interceptando-os pela rede ou obtendo acesso físico à nossa infraestrutura), portanto CONSIDERE criptografá-los para evitar possíveis violações de confidencialidade!
+#+end_quote
+
+Após estabelecer uma comunicação por meio do nosso email, o contato poderá ser migrado para uma plataforma de mensageria instantânea, de acordo com suas necessidades de confidencialidade.
+
+Contatos que não sejam para fins comerciais/negociais também podem ser feitos através de qualquer uma das nossas [[#social_media][redes sociais]].
+
+** Chave PGP
+:properties:
+:custom_id: pgp_key
+:end:
+
+Nossa chave PGP (~0xDCCF81159E92BF1E~) está disponível por meio de diversos /keyservers/ (p. ex.: [[https://pgp.mit.edu/][MIT]], [[https://keys.openpgp.org/][OpenPGP]] e [[https://keyserver.ubuntu.com/][Ubuntu]]), mas você também pode [[file:../0xDCCF81159E92BF1E.asc][clicar aqui para baixá-la diretamente]] ou copiar seu conteúdo abaixo:
+
+#+include: "../0xDCCF81159E92BF1E.asc" src text
+
+** Redes sociais
+:properties:
+:custom_id: social_media
+:end:
+
+Assim como qualquer outro negócio do século XXI, o Nigella Group também está nas redes sociais. Todos os perfis estão no rodapé deste site. Você também pode acessá-los a partir dessa lista:
+
+- [[https://www.instagram.com/nigellagroup][Instagram]]
+
+- [[https://t.me/nigellagroup][Telegram]]
+
+- [[https://www.youtube.com/@nigellagroup][YouTube]]
+
+- [[https://www.linkedin.com/company/nigella-group][LinkedIn]]
