@@ -83,7 +83,7 @@ Nota: todos os formatos são disponibilizados adotando-se as medidas adequadas p
 :end:
 
 #+begin_quote
-Nota: consulte [[file:../about.org::#how_we_accept_payments][como aceitamos pagamentos]] e escolha seu método preferido. Além disso, lembre-se de que *pessoas físicas* ganham 20% de desconto ao pagar com crypto!
+Nota: consulte [[file:../about.org::#how_we_accept_payments][como aceitamos pagamentos]] e escolha seu método preferido. Além disso, lembre-se de que *pessoas físicas* podem ganhar 20% de desconto ao pagar com crypto!
 #+end_quote
 
 - *Assíncrono*

@@ -41,16 +41,20 @@ Nosso objetivo é suportar o máximo de moedas possível, mas atualmente aceitam
 
 - Crypto
 
-  + BTC
+  + BTC (apenas Mainnet)
 
   + XMR
+
+  + ETH e tokens ERC-20 (USDT, SHIB, PEPE, etc.)
+
+  + TRX e tokens TRC-20 (USDT, JST, SUN, etc.)
 
 Para moedas fiduciárias, os métodos de pagamento disponíveis são:
 
 - Pix (somente Brasil)
 
 #+begin_quote
-Nota: *pessoas físicas* que optarem por pagar com crypto ganham 20% de desconto em *todas* as soluções disponíveis! Para casos distintos deste, descontos poderão ser discutidos durante negociações.
+Nota: *pessoas físicas* que optarem por pagar com crypto podem ganhar 20% de desconto em *todas* as soluções disponíveis! Para casos distintos deste, descontos poderão ser discutidos durante negociações.
 #+end_quote
 
 ** Open Source

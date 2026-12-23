@@ -19,7 +19,7 @@
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf199f;</span> <br>@@ *Vertex*
+@@html:<img src="/assets/img/icon/timer_sand_complete.svg" class="icon"> <br>@@ *Vertex*
 
 Centro de aprendizagem
 
@@ -30,7 +30,7 @@ Centro de aprendizagem
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<img src="/assets/logo/icon.png" height="54px"> <br>@@ *Assessoria*
+@@html:<img src="/assets/img/logo/icon.png" class="icon"> <br>@@ *Assessoria*
 
 Avaliações de inteligência
 

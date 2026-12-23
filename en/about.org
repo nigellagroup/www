@@ -20,7 +20,7 @@ The birth of Nigella Group was caused by the constant evolution of foreign and d
 
 The heads behind Nigella Group are:
 
-- [[https://sidneypepo.com][Sidney P. J. S. Pinto | Founder]]: with a strong 10-year background in SecOps, he's the intel operator behind our solutions. Proven ability to mitigate threats, improve infrastructure resilience and investigate barely known security measures up to chipset-level. Lifts up the quality baseline of results of everything he works on.
+- [[https://sidneypepo.com][Sidney P. J. S. Pinto | Founder]]: with a strong 10-year background in SecOps, he's the intelligence operator behind our solutions. Proven ability to mitigate threats, improve infrastructure resilience and investigate barely known security measures up to chipset-level. Lifts up the quality baseline of results of everything he works on.
 
 - [[https://www.youtube.com/@ellenmanga][Ellen M. J. S. Pinto | Co-founder]]: from creativity to acoustic guitar, she's the artist who shapes our product and user experience. People leadership and management is also bundled. Proactively building the future of this company. Who named Nigella Group based in the /Nigella damascena/ flower, inspired by the White Lotus, from Avatar.
 
@@ -41,16 +41,20 @@ We aim to support as much currencies as possible, but currently we accept:
 
 - Crypto
 
-  + BTC
+  + BTC (Mainnet only)
 
   + XMR
+
+  + ETH and ERC-20 tokens (USDT, SHIB, PEPE, etc.)
+
+  + TRX and TRC-20 tokens (USDT, JST, SUN, etc.)
 
 For fiat money, available payment methods are:
 
 - Pix (Brazil only)
 
 #+begin_quote
-Note: *individuals* who choose to pay with crypto get 20% discount in *all* available solutions! For cases other than this, discounts can be discussed during negotiations.
+Note: *individuals* who choose to pay with crypto can get 20% discount in *all* available solutions! For cases other than this, discounts can be discussed during negotiations.
 #+end_quote
 
 ** Open Source

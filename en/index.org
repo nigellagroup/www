@@ -103,7 +103,7 @@ Enumerate, report and deploy solutions.
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf04fe;</span> <br>@@ *MISSION*
+@@html:<img src="/assets/img/icon/target.svg" class="icon"> <br>@@ *MISSION*
 
 Provide /the ultimate/ intelligence solutions.
 
@@ -112,7 +112,7 @@ Provide /the ultimate/ intelligence solutions.
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf06d0;</span> <br>@@ *VISION*
+@@html:<img src="/assets/img/icon/eye_outline.svg" class="icon"> <br>@@ *VISION*
 
 Become /the main/ reference in the field.
 
@@ -121,7 +121,7 @@ Become /the main/ reference in the field.
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf05d1;</span> <br>@@ *VALUES*
+@@html:<img src="/assets/img/icon/scale_balance.svg" class="icon"> <br>@@ *VALUES*
 
 Ensure /the greatest/ experience to our customers.
 

@@ -19,7 +19,7 @@ The only way to reach us to discuss any formal subject (e.g.: requesting quotes,
 As an intelligence agency, we are aware of the many privacy issues in the protocols behind email, so, if your message needs confidentiality, use [[#pgp_key][our PGP key]] to encrypt its contents.
 
 #+begin_quote
-Note: our mail server *is self-hosted*, which means that your emails will be stored in a server ONLY accessible by us. This, although, does NOT mean that no one else can get access to your emails (i.e.: by intercepting them over the network or by getting physical access to our infrastructure), so CONSIDER encrypting them in order to avoid any potential confidentiality violations!
+Note: our mail server *is self-hosted*, which means that your emails will be stored in a server ONLY accessible by us. This, although, does NOT mean that no one else can get access to your emails (i.e. by intercepting them over the network or by getting physical access to our infrastructure), so CONSIDER encrypting them in order to avoid any potential confidentiality violations!
 #+end_quote
 
 After establishing a communication via our email, the contact can be migrated to an instant messaging platform, according to your confidentiality needs.

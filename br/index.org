@@ -103,7 +103,7 @@ Enumerar, reportar e implantar soluções.
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf04fe;</span> <br>@@ *MISSÃO*
+@@html:<img src="/assets/img/icon/target.svg" class="icon"> <br>@@ *MISSÃO*
 
 Oferecer /as melhores/ soluções de inteligência.
 
@@ -112,7 +112,7 @@ Oferecer /as melhores/ soluções de inteligência.
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf06d0;</span> <br>@@ *VISÃO*
+@@html:<img src="/assets/img/icon/eye_outline.svg" class="icon"> <br>@@ *VISÃO*
 
 Se tornar /a principal/ referência na área.
 
@@ -121,7 +121,7 @@ Se tornar /a principal/ referência na área.
 <div class="content_block bigger rounded with_border">
 #+end_export
 
-@@html:<span class="icon">&#xf05d1;</span> <br>@@ *VALORES*
+@@html:<img src="/assets/img/icon/scale_balance.svg" class="icon"> <br>@@ *VALORES*
 
 Garantir /a melhor/ experiência aos clientes.
 

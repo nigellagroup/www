@@ -2,11 +2,11 @@
 ":" ; pushd "$(dirname ${0})"; emacs -Q --script "$(basename ${0})" -- "${@}"; exit ${?} # -*- mode: emacs-lisp; -*-
 ;;; build.el --- Build script for Org-made documents -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2026 Nigella Group
+;; Copyright (C) 2026-2027 Nigella Group
 
 ;; Author: Sidney PEPO <sidneypepo@disroot.org>
 
-;; Version: 20261218
+;; Version: 20261223
 ;; Keywords: webpage, curriculum vitae, cv, resume
 
 ;; This file is not part of GNU Emacs.
@@ -90,14 +90,13 @@
 		     :base-directory ,path
 		     :publishing-directory ,path
 		     :base-extension "org"
-		     ;; :exclude "sidneypepo/"
 		     :recursive t
 		     :publishing-function org-html-publish-to-html
 
 		     :author ""
 		     :html-doctype "html5"
 		     :html-head "<meta name=\"color-scheme\" content=\"dark light\">
-<link rel=\"icon\" href=\"/assets/logo/favicon.ico\" type=\"image/x-icon\">
+<link rel=\"icon\" href=\"/assets/img/logo/favicon.ico\" type=\"image/x-icon\">
 <link rel=\"stylesheet\" href=\"/assets/css/style.css\" type=\"text/css\"/>"
 		     :html-head-include-default-style nil
 		     :html-html5-fancy t
@@ -106,11 +105,11 @@
 		     :html-postamble	; FOOTER
 		     ,(format "<footer>
 <p>Copyright &copy; 2026-2027 Nigella Group</p>
-<p><a href=\"https://www.instagram.com/nigellagroup\" target=\"_blank\" alt=\"Instagram\" class=\"icon\">&#xf16d;</a>
-<a href=\"https://t.me/nigellagroup\" target=\"_blank\" alt=\"Telegram\" class=\"icon\">&#xf2c6;</a>
-<a href=\"https://www.youtube.com/@nigellagroup\" target=\"_blank\" alt=\"YouTube\" class=\"icon\">&#xf16a;</a>
-<a href=\"https://www.linkedin.com/company/nigella-group\" target=\"_blank\" alt=\"LinkedIn\" class=\"icon\">&#xf08c;</a>
-<a href=\"/%s/about.html#open_source\" target=\"_blank\" alt=\"Git\" class=\"icon\">&#xefa0;</a></p>
+<p><a href=\"https://www.instagram.com/nigellagroup\" target=\"_blank\"><img src=\"/assets/img/icon/instagram.svg\" alt=\"Instagram\" class=\"icon\"></a>
+<a href=\"https://t.me/nigellagroup\" target=\"_blank\"><img src=\"/assets/img/icon/telegram.svg\" alt=\"Telegram\" class=\"icon\"></a>
+<a href=\"https://www.youtube.com/@nigellagroup\" target=\"_blank\"><img src=\"/assets/img/icon/youtube.svg\" alt=\"YouTube\" class=\"icon\"></a>
+<a href=\"https://www.linkedin.com/company/nigella-group\" target=\"_blank\"><img src=\"/assets/img/icon/linkedin_square.svg\" alt=\"LinkedIn\" class=\"icon\"></a>
+<a href=\"/%s/about.html#open_source\" target=\"_blank\"><img src=\"/assets/img/icon/git_alt.svg\" alt=\"Git\" class=\"icon\"></a></p>
 </footer>" id)
 		     :html-preamble	; HEADER
 		     ,(format "<header>
@@ -156,5 +155,24 @@
   (org-publish (nth 0 lang)))
 
 (message "[+] Build finished!")
+
+(message "[*] Generating sitemap...")
+
+(with-temp-file "sitemap.xml"
+  (insert "<?xml version=\"1.0\" encoding=\"UTF-8\"?>
+<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n")
+
+  (dolist (i (directory-files-recursively "." ".html" nil t t))
+    (setq stamp (decode-time (nth 5 (file-attributes i))))
+
+    (insert (format "  <url>
+    <loc>https://www.nigellagroup.com/%s</loc>
+    <lastmod>%04d-%02d-%02d</lastmod>
+    <priority>0.8</priority>
+  </url>\n" (substring i 2) (nth 5 stamp) (nth 4 stamp) (nth 3 stamp))))
+
+  (insert "</urlset>\n"))
+
+(message "[+] Sitemap generated!")
 
 ;;; build.el ends here

@@ -20,20 +20,20 @@ h1 {
 }
 
 #outline-container-tomorrows_intelligence_made_today {
-	background-color: var(--color-bg);
+	background-color: var(--color_bg);
 }
 
 #outline-container-what_we_deliver,
 #outline-container-our_axes {
-	background-color: var(--color-fg);
+	background-color: var(--color_fg);
 }
 
 #outline-container-how_we_work {
-	background-color: var(--color-bg);
+	background-color: var(--color_bg);
 }
 
 #outline-container-contact_us {
-	background-color: var(--color-primary);
+	background-color: var(--color_primary);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -42,7 +42,7 @@ h1 {
 :is(#what_we_deliver,
 	#how_we_work,
 	#our_axes)::before {
-	color: var(--color-primary);
+	color: var(--color_primary);
 }
 
 :is(#how_we_work,
@@ -50,7 +50,7 @@ h1 {
 #text-tomorrows_intelligence_made_today,
 #text-how_we_work,
 #text-contact_us {
-	color: var(--color-fg);
+	color: var(--color_fg);
 }
 
 #text-what_we_deliver li p:nth-child(1),
@@ -60,7 +60,7 @@ h1 {
 
 #text-what_we_deliver li:nth-child(1),
 #text-what_we_deliver li:nth-child(1)::marker {
-	color: var(--color-fg);
+	color: var(--color_fg);
 }
 
 #text-what_we_deliver li:nth-child(1):hover {
@@ -76,16 +76,16 @@ h1 {
 }
 
 #text-contact_us p a {
-	color: var(--color-bg);
+	color: var(--color_bg);
 }
 
 #text-contact_us .button a {
-	border-color: var(--color-bg);
-	color: var(--color-fg);
+	border-color: var(--color_bg);
+	color: var(--color_fg);
 }
 
 #text-contact_us .button a:hover {
-	background-color: var(--color-bg);
+	background-color: var(--color_bg);
 }
 
 @media all and (min-width: 38em) {
